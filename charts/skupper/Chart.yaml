@@ -2,4 +2,4 @@ apiVersion: v2
 name: skupper
 description: Helm chart for setting up Skupper.
 version: 0.6.0
-appVersion: 2.2.2
+appVersion: 2.3.0

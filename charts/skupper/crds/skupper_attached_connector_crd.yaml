@@ -34,7 +34,7 @@ spec:
                 tlsCredentials:
                   description: |-
                     Advanced. The name of a bundle of TLS certificates used for secure router-to-server communication. The bundle contains the trusted server certificate (usually a CA). It optionally includes a client certificate and key for mutual TLS.
-                    On Kubernetes, the value is the name of a Secret in the current namespace. On Docker, Podman, and Linux, the value is the name of a directory under input/certs/ in the current namespace.
+                    The value is the name of a Secret in the Site namespace (spec.siteNamespace).
                   type: string
                 useClientCert:
                   type: boolean
@@ -43,7 +43,7 @@ spec:
                 type:
                   type: string
                   description: |-
-                    Selected protocol for service networking. By default, its value is TCP, the only option available.
+                    Selected protocol for application networking. By default, its value is TCP, the only option available.
                 includeNotReadyPods:
                   description: |-
                     Advanced. If true, include server pods in the NotReady state. By default it is false.

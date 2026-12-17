@@ -1,6 +1,6 @@
 # skupper
 
-![Version: 0.6.0](https://img.shields.io/badge/Version-0.6.0-informational?style=flat-square) ![AppVersion: 2.2.2](https://img.shields.io/badge/AppVersion-2.2.2-informational?style=flat-square)
+![Version: 0.6.0](https://img.shields.io/badge/Version-0.6.0-informational?style=flat-square) ![AppVersion: 2.3.0](https://img.shields.io/badge/AppVersion-2.3.0-informational?style=flat-square)
 
 Helm chart for setting up Skupper.
 
@@ -21,7 +21,7 @@ Helm chart for setting up Skupper.
 | kubeAdaptor.image | string | `"quay.io/skupper/kube-adaptor"` |  |
 | kubeAdaptor.tag | string | `""` | Default to appVersion if tag is not set |
 | routerImage.image | string | `"quay.io/skupper/skupper-router"` |  |
-| routerImage.tag | string | `"3.5.2"` |  |
+| routerImage.tag | string | `"3.5.4"` |  |
 | scope | string | `"cluster"` | Available options: cluster, namespace |
 | tolerations | list | `[]` | Tolerations for the skupper-controller deployment |
 
